@@ -1,0 +1,313 @@
+/* Root Container */
+.card-flip-memory-game-container {
+  padding: 40px;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  background: #14332e;
+}
+
+/* Header: Back & Rules */
+.card-flip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.card-flip-memory-back-button {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+  color: #ffffff;
+  font-weight: 600;
+  gap: 6px;
+  transition: color 0.3s;
+}
+
+.card-flip-memory-back-button:hover {
+  color: #0b69ff;
+}
+
+.card-flip-memory-arrow {
+  vertical-align: middle;
+}
+
+/* Rules Button */
+.card-flip-memory-rules-button {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #ffffff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.card-flip-memory-rules-button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid #ffffff;
+}
+
+/* Score, Time, Flip Count */
+.card-flip-memory-score-time {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+.time {
+  text-align: center;
+}
+
+.card-flip-memory-title {
+  text-align: center;
+}
+
+/* Card Grid */
+.card-flip-memory-card-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  list-style: none;
+  padding: 20px;
+  background: #154315;
+  border-radius: 8px;
+  width: 40%;
+  margin: 0 auto;
+}
+
+/* Card Button */
+.card-flip-memory-card-button {
+  background: #a7f3d080;
+  border-radius: 8px;
+  aspect-ratio: 5 / 7;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+  width: 90%;
+  height: auto;
+  max-height: 100px;
+  border: none;
+}
+
+/* Flip Effect: Change color to white */
+.card-flip-memory-card-button.flipped {
+  background-color: #ffffff;
+}
+
+/* Hover effect */
+.card-flip-memory-card-button:hover:not(:disabled) {
+  transform: scale(1.05);
+}
+
+.card-flip-memory-card-button img {
+  max-width: 70%;
+  max-height: 70%;
+}
+
+.card-flip-memory-card-back {
+  width: 80%;
+  height: 70%;
+  background-image: url('https://res.cloudinary.com/dulamwlvj/image/upload/v1753677576/foot-print_16_rxxlle.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 6px;
+}
+
+/* Result View */
+.card-flip-memory-result-view {
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 18px;
+  background: #14332e;
+  height: 100vh;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-flip-memory-result-view img {
+  width: 70px;
+  height: 70px;
+}
+
+.card-flip-memory-result-message {
+  color: #4ade80;
+}
+
+.card-flip-memory-result-emoji {
+  width: 150px;
+  margin: 20px auto;
+  display: block;
+}
+
+.card-flip-memory-start-button {
+  background-color: #ffffff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 6px;
+  color: #14332e;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 25px;
+  transition: background-color 0.3s;
+}
+
+.card-flip-memory-start-button:hover {
+  background-color: #999797;
+}
+
+/* Popup Content Box */
+.card-flip-memory-modal-overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+}
+
+.card-flip-memory-modal-content {
+  background: white;
+  padding: 20px 24px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 600px;
+  margin: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  outline: none;
+}
+
+/* Close Button Inside Popup */
+.card-flip-memory-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #000000;
+}
+
+/* Rules List Inside Popup */
+.card-flip-memory-rules-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.card-flip-memory-rule-item {
+  flex: 1;
+  min-width: 250px;
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.card-flip-memory-rule-item li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* ReactJS Popup Overlay Fix */
+.reactjs-popup-overlay {
+  background: rgba(0, 0, 0, 0.5) !important;
+  backdrop-filter: blur(2px);
+  z-index: 999 !important;
+}
+
+/* -------------------------- */
+/*         MEDIA QUERIES     */
+/* -------------------------- */
+
+/* Tablets (≤ 1024px) */
+@media screen and (max-width: 1024px) {
+  .card-flip-memory-card-grid {
+    grid-template-columns: repeat(4, 1fr);
+    width: 60%;
+  }
+
+  .card-flip-memory-card-button {
+    max-height: 90px;
+  }
+
+  .card-flip-memory-result-view {
+    font-size: 16px;
+  }
+}
+
+/* Mobile Devices (≤ 768px) */
+@media screen and (max-width: 768px) {
+  .card-flip-memory-game-container {
+    padding: 20px;
+  }
+
+  .card-flip-memory-card-grid {
+    grid-template-columns: repeat(4, 1fr);
+    width: 100%;
+    padding: 10px;
+  }
+
+  .card-flip-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .card-flip-memory-score-time {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .card-flip-memory-card-button {
+    max-height: 80px;
+  }
+
+  .card-flip-memory-result-view img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .card-flip-memory-start-button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+
+/* Small Devices (≤ 480px) */
+@media screen and (max-width: 480px) {
+  .card-flip-memory-card-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+
+  .card-flip-memory-card-button {
+    max-height: 70px;
+  }
+
+  .card-flip-memory-popup-content {
+    padding: 15px;
+  }
+
+  .card-flip-memory-result-emoji {
+    width: 100px;
+  }
+}

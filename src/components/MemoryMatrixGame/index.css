@@ -1,0 +1,277 @@
+/* === BASE STYLES === */
+
+.matrix-game-playing-container {
+  padding: 20px;
+  text-align: center;
+  background: #1a202c;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.grid-container {
+  display: grid;
+  gap: 10px;
+  margin: 20px auto;
+  width: fit-content;
+}
+
+.matrix-play-modal-overlay {
+  background-color: rgba(0, 0, 0, 0.75);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+}
+
+.matrix-play-modal-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  right: auto;
+  bottom: auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  transform: translate(-50%, -50%);
+  max-width: 1000px;
+  width: 100%;
+  outline: none;
+}
+
+.matrix-close-btn {
+  background: transparent;
+  border: none;
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  cursor: pointer;
+}
+
+.matrix-play-rules-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.matrix-play-rule-item {
+  flex: 1;
+  min-width: 250px;
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.matrix-play-rule-item li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.box {
+  width: 60px;
+  height: 60px;
+  background-color: #dcdcdc;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.box.highlighted {
+  background: #467aff;
+}
+
+.box.selected {
+  background-color: #467aff;
+}
+
+.box.wrong {
+  background-color: red !important;
+  cursor: default;
+}
+
+.matrix-title {
+  color: #ffffff;
+  font-size: 2rem;
+  margin-top: 10px;
+}
+
+.levels {
+  color: #ffffff;
+}
+
+.congratulations {
+  color: #467aff;
+  font-size: 2rem;
+}
+
+.matrix-game-result-container {
+  text-align: center;
+  padding: 40px 20px;
+  background: #1a202c;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.matrix-emoji-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.matrix-result-emoji {
+  width: 40px;
+  margin: 0 5px;
+  margin-right: 20px;
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+  opacity: 1;
+}
+
+.active-emoji {
+  transform: scale(1.2);
+  opacity: 1;
+}
+
+.progress-bar-container {
+  height: 10px;
+  background-color: #eee;
+  border-radius: 5px;
+  overflow: hidden;
+  width: 94%;
+  max-width: 500px;
+}
+
+.matrix-levels {
+  width: 90%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: #467aff;
+  transition: width 0.5s ease;
+}
+
+.play-again-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-top: 20px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.play-again-btn:hover {
+  background-color: #0056b3;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.close-btn:hover {
+  color: #000;
+}
+
+/* === MEDIA QUERIES === */
+
+/* Small devices (phones ≤480px) */
+@media (max-width: 480px) {
+  .box {
+    width: 40px;
+    height: 40px;
+  }
+
+  .matrix-title,
+  .congratulations {
+    font-size: 1.5rem;
+  }
+
+  .matrix-result-emoji {
+    width: 30px;
+    margin-right: 2px;
+  }
+
+  .play-again-btn {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .progress-bar-container {
+    width: 100%;
+  }
+
+  .matrix-levels {
+    font-size: 12px;
+  }
+}
+
+/* Medium devices (tablets 481px–768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .box {
+    width: 50px;
+    height: 50px;
+  }
+
+  .matrix-title,
+  .congratulations {
+    font-size: 1.75rem;
+  }
+
+  .matrix-result-emoji {
+    width: 35px;
+    margin-right: 15px;
+  }
+
+  .play-again-btn {
+    font-size: 15px;
+  }
+
+  .progress-bar-container {
+    width: 80%;
+  }
+}
+
+/* Large devices (laptops/desktops ≥769px) */
+@media (min-width: 769px) {
+  .box {
+    width: 60px;
+    height: 60px;
+  }
+
+  .matrix-title,
+  .congratulations {
+    font-size: 2rem;
+  }
+
+  .matrix-result-emoji {
+    width: 40px;
+  }
+
+  .play-again-btn {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,203 @@
+.matrix-container {
+  padding: 40px;
+  font-family: Roboto, sans-serif;
+  background: #1a202c;
+  min-height: 100vh;
+}
+
+.matrix-back-button {
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  color: #ffffff;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.matrix-body-container {
+  max-width: 70vw;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.matrix-paper {
+  text-align: center;
+  font-size: 32px;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.matrix-image-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.matrix-image {
+  width: 250px;
+  height: auto;
+}
+
+.matrix-rules-container {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin-top: 20px;
+}
+
+.matrix-rules-title {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.matrix-rules-list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.matrix-rule-item {
+  width: 450px;
+}
+
+.matrix-rules-list li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  padding: 10px;
+}
+
+.matrix-start-button {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  display: block;
+  margin: 0 auto;
+  background: #467aff;
+  color: #ffffff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.matrix-start-button:hover {
+  background-color: #7763fa;
+}
+
+/* ----------- Responsive Media Queries ----------- */
+
+/* Small devices (phones, less than 600px) */
+@media (max-width: 599px) {
+  .matrix-body-container {
+    padding: 20px;
+    max-width: 90vw;
+  }
+
+  .matrix-paper {
+    font-size: 24px;
+  }
+
+  .matrix-image {
+    width: 160px;
+  }
+
+  .matrix-rules-title {
+    font-size: 18px;
+  }
+
+  .matrix-rules-list {
+    flex-direction: column;
+    padding-left: 16px;
+  }
+
+  .matrix-rule-item {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .matrix-rules-list li {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .matrix-start-button {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+}
+
+/* Medium devices (tablets, 600px to 899px) */
+@media (min-width: 600px) and (max-width: 899px) {
+  .matrix-body-container {
+    max-width: 85vw;
+  }
+
+  .matrix-paper {
+    font-size: 28px;
+  }
+
+  .matrix-image {
+    width: 200px;
+  }
+
+  .matrix-rule-item {
+    width: 100%;
+  }
+
+  .matrix-start-button {
+    font-size: 15px;
+  }
+}
+
+/* Large devices (laptops/desktops, 900px to 1199px) */
+@media (min-width: 900px) and (max-width: 1199px) {
+  .matrix-body-container {
+    max-width: 80vw;
+  }
+
+  .matrix-paper {
+    font-size: 30px;
+  }
+
+  .matrix-image {
+    width: 230px;
+  }
+
+  .matrix-rule-item {
+    width: 48%;
+  }
+
+  .matrix-start-button {
+    font-size: 16px;
+  }
+}
+
+/* Extra large devices (1200px and up) */
+@media (min-width: 1200px) {
+  .matrix-body-container {
+    max-width: 70vw;
+  }
+
+  .matrix-paper {
+    font-size: 32px;
+  }
+
+  .matrix-image {
+    width: 250px;
+  }
+
+  .matrix-rule-item {
+    width: 450px;
+  }
+
+  .matrix-start-button {
+    font-size: 16px;
+  }
+}
